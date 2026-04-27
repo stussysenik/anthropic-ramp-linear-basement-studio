@@ -1,0 +1,1 @@
+This imported note proves the plain text ingestion path works during automated interaction testing.
